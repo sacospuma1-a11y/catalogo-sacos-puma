@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo - Sacos Puma</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f4f6f9; color: #333; }
+        
+        /* Encabezado */
+        .header { background-color: #1a5276; color: white; text-align: center; padding: 20px; }
+        .header h1 { font-size: 2rem; font-weight: 300; }
+        
+        /* Contenedor del catálogo */
+        .container { max-width: 1200px; margin: 30px auto; padding: 0 15px; }
+        
+        /* Cuadrícula de productos */
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 25px; }
+        
+        /* Tarjeta de producto */
+        .card { background: white; border-radius: 8px; overflow: hidden; box-shadow: 0 4px 8px rgba(0,0,0,0.05); transition: transform 0.2s; text-align: center; padding-bottom: 15px; }
+        .card:hover { transform: translateY(-5px); box-shadow: 0 8px 16px rgba(0,0,0,0.1); }
+        .card img { width: 100%; height: 200px; object-fit: contain; padding: 15px; background-color: #fff; }
+        
+        /* Textos del producto */
+        .category { font-size: 0.7rem; color: #7f8c8d; text-transform: uppercase; margin-top: 10px; letter-spacing: 1px; }
+        .title { font-size: 1rem; font-weight: bold; margin: 5px 15px; color: #2c3e50; }
+        .price-box { display: flex; justify-content: space-between; align-items: center; padding: 15px; margin-top: auto; }
+        .price-label { font-size: 0.8rem; color: #7f8c8d; }
+        .price { background-color: #f1c40f; color: #333; padding: 5px 10px; border-radius: 4px; font-weight: bold; font-size: 0.9rem; }
+        
+        /* Botón de WhatsApp */
+        .btn-wsp { display: block; background-color: #25D366; color: white; text-decoration: none; padding: 10px; margin: 0 15px; border-radius: 5px; font-weight: bold; margin-top: 10px; }
+        .btn-wsp:hover { background-color: #1ebe5b; }
+        
+        /* Pie de página */
+        .footer { text-align: center; padding: 30px; color: #7f8c8d; font-size: 0.9rem; margin-top: 40px; }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>Sacos Puma & LePutejidos</h1>
+        <p>Fabricantes directos de sacos y bolsas de polipropileno</p>
+    </div>
+
+    <div class="container">
+        <div class="grid">
+            
+            <!-- PRODUCTO 1 -->
+            <div class="card">
+                <img src="AQUI_PON_TU_URL_DE_FOTO" alt="Saco Minero">
+                <div class="category">Sacos de Polipropileno</div>
+                <div class="title">Saco Minero 50x80 cm</div>
+                <div class="price-box">
+                    <span class="price-label">Por mayor desde</span>
+                    <span class="price">S/ 1.420.00</span>
+                </div>
+                <a href="https://wa.me/519558264661?text=Hola,%20quiero%20cotizar%20el%20Saco%20Minero" class="btn-wsp" target="_blank">Cotizar por WhatsApp</a>
+            </div>
+
+            <!-- PRODUCTO 2 -->
+            <div class="card">
+                <img src="AQUI_PON_TU_URL_DE_FOTO" alt="Saco Cosechero">
+                <div class="category">Sacos de Polipropileno</div>
+                <div class="title">Saco Cosechero Negro 120 kg</div>
+                <div class="price-box">
+                    <span class="price-label">Por mayor desde</span>
+                    <span class="price">S/ 1.200.00</span>
+                </div>
+                <a href="https://wa.me/519558264661?text=Hola,%20quiero%20cotizar%20el%20Saco%20Cosechero" class="btn-wsp" target="_blank">Cotizar por WhatsApp</a>
+            </div>
+
+            <!-- PRODUCTO 3 -->
+            <div class="card">
+                <img src="AQUI_PON_TU_URL_DE_FOTO" alt="Saco Payaso">
+                <div class="category">Sacos de Polipropileno</div>
+                <div class="title">Saco Payaso Rojo / Personalizado</div>
+                <div class="price-box">
+                    <span class="price-label">Por mayor desde</span>
+                    <span class="price">S/ 900.00</span>
+                </div>
+                <a href="https://wa.me/519558264661?text=Hola,%20quiero%20cotizar%20el%20Saco%20Payaso" class="btn-wsp" target="_blank">Cotizar por WhatsApp</a>
+            </div>
+
+            <!-- PRODUCTO 4 -->
+            <div class="card">
+                <img src="AQUI_PON_TU_URL_DE_FOTO" alt="Bolsa de Mercado">
+                <div class="category">LePutejidos</div>
+                <div class="title">Bolsa de Mercado Ecológica</div>
+                <div class="price-box">
+                    <span class="price-label">Por mayor desde</span>
+                    <span class="price">S/ 870.00</span>
+                </div>
+                <a href="https://wa.me/519984367941?text=Hola,%20quiero%20cotizar%20Bolsas%20de%20Mercado" class="btn-wsp" target="_blank">Cotizar por WhatsApp</a>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="footer">
+        <p>📍 Arequipa, Perú | 📞 +51 955 826 461</p>
+        <p>&copy; 2026 Sacos Puma. Todos los derechos reservados.</p>
+    </div>
+
+</body>
+</html>
