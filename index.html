@@ -9,8 +9,16 @@
         body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f4f6f9; color: #333; }
         
         /* Encabezado */
-        .header { background-color: #1a5276; color: white; text-align: center; padding: 20px; }
+                .header { background-color: #1a5276; color: white; text-align: center; padding: 20px; }
         .header h1 { font-size: 2rem; font-weight: 300; }
+        
+        /* NUEVO: Estilos para la información legal */
+        .legal-info { 
+            margin-top: 15px; 
+            font-size: 0.8rem; 
+            color: #b0c4de; /* Un color celeste grisáceo para que no resalte tanto como el título */
+            line-height: 1.5;
+        }
         
         /* Contenedor del catálogo */
         .container { max-width: 1200px; margin: 30px auto; padding: 0 15px; }
@@ -58,14 +66,16 @@
 </head>
 <body>
 
-    <div class="header">
+    <    <div class="header">
         <h1>Sacos Puma & LePutejidos</h1>
         <p>Fabricantes directos de sacos y bolsas de polipropileno</p>
-    </div>
-
-    <div class="container">
-        <div class="grid">
-            
+        
+        <div class="legal-info">
+            <p><strong>Razón Social:</strong> Corporación Integral Puma S.A.C. &nbsp;|&nbsp; <strong>RUC:</strong> 20608096915</p>
+            <p><strong>Partida Registral:</strong> 11474991 (SUNARP Arequipa) &nbsp;|&nbsp; <strong>Dirección Fiscal:</strong> Av. José Carlos Mariátegui 308, Cayma - Arequipa</p>
+            <p>📞 <strong>Central Telefónica:</strong> +51 955 826 461 &nbsp;|&nbsp; 📧 <strong>Correo:</strong> corporacionintegralpuamasc@gmail.com</p>
+        </div>
+              
             <!-- PRODUCTO 1 -->
             <div class="card">
                 <img src="https://github.com/sacospuma1-a11y/catalogo-sacos-puma/blob/main/sacos%20mineros.png?raw=true" alt="Saco Minero" onclick="abrirFoto(this.src)" style="cursor: pointer;">
