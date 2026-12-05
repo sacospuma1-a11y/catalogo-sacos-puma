@@ -36,7 +36,23 @@
         
         /* Pie de página */
         .footer { text-align: center; padding: 30px; color: #7f8c8d; font-size: 0.9rem; margin-top: 40px; }
-    </style>
+           /* Estilos para el Lightbox (Foto ampliada) */
+        .lightbox {
+            display: none; 
+            position: fixed; 
+            z-index: 1000; 
+            left: 0; top: 0; 
+            width: 100%; height: 100%; 
+            background-color: rgba(0,0,0,0.8); 
+            justify-content: center; 
+            align-items: center; 
+            cursor: zoom-out;
+        }
+        .lightbox img {
+            max-width: 90%; 
+            max-height: 90%; 
+            border-radius: 8px;
+        } </style>
 </head>
 <body>
 
@@ -50,7 +66,7 @@
             
             <!-- PRODUCTO 1 -->
             <div class="card">
-                <img src="https://github.com/sacospuma1-a11y/catalogo-sacos-puma/blob/main/sacos%20mineros.png?raw=true" alt="Saco Minero">
+                <img src="https://github.com/sacospuma1-a11y/catalogo-sacos-puma/blob/main/sacos%20mineros.png?raw=true" alt="Saco Minero"onclick="abrirFoto(this.src)" style="cursor: pointer;">>
                 <div class="category">Sacos de Polipropileno</div>
                 <div class="title">Saco Minero 55*99 cm</div>
                 <div class="price-box">
@@ -98,7 +114,21 @@
 
         </div>
     </div>
+    <!-- Contenedor del Lightbox -->
+    <div id="miLightbox" class="lightbox" onclick="cerrarFoto()">
+        <img id="fotoAmpliada" src="" alt="Foto ampliada">
+    </div>
 
+    <!-- El Script que hace que funcione -->
+    <script>
+        function abrirFoto(url) {
+            document.getElementById('fotoAmpliada').src = url;
+            document.getElementById('miLightbox').style.display = 'flex';
+        }
+        function cerrarFoto() {
+            document.getElementById('miLightbox').style.display = 'none';
+        }
+    </script>
     <div class="footer">
         <p>📍 Arequipa, Perú | 📞 +51 959133265</p>
         <p>&copy; 2026 Sacos Puma. Todos los derechos reservados.</p>
