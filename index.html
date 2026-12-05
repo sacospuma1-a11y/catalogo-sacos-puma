@@ -37,7 +37,21 @@
         .price-box { display: flex; justify-content: space-between; align-items: center; padding: 15px; margin-top: auto; }
         .price-label { font-size: 0.8rem; color: #7f8c8d; }
         .price { background-color: #f1c40f; color: #333; padding: 5px 10px; border-radius: 4px; font-weight: bold; font-size: 0.9rem; }
-        
+                /* Estilo para el stock */
+        .stock-tag {
+            display: inline-block;
+            background-color: #e8f5e9; /* Fondo verde claro */
+            color: #2e7d32; /* Texto verde oscuro */
+            padding: 4px 10px;
+            border-radius: 12px;
+            font-size: 0.75rem;
+            font-weight: bold;
+            margin-top: 5px;
+        }
+        .stock-tag.agotado {
+            background-color: #ffebee; /* Fondo rojo claro */
+            color: #c62828; /* Texto rojo */
+        }
         /* Botón de WhatsApp */
         .btn-wsp { display: block; background-color: #25D366; color: white; text-decoration: none; padding: 10px; margin: 0 15px; border-radius: 5px; font-weight: bold; margin-top: 10px; }
         .btn-wsp:hover { background-color: #1ebe5b; }
@@ -81,10 +95,15 @@
         <div class="grid">
             
             <!-- PRODUCTO 1 -->
+                        <!-- PRODUCTO 1 -->
             <div class="card">
                 <img src="https://github.com/sacospuma1-a11y/catalogo-sacos-puma/blob/main/sacos%20mineros.png?raw=true" alt="Saco Minero" onclick="abrirFoto(this.src)" style="cursor: pointer;">
                 <div class="category">Sacos de Polipropileno</div>
                 <div class="title">Saco Minero 55*99 cm</div>
+                
+                <!-- LÍNEA NUEVA DE STOCK -->
+                <div><span class="stock-tag">✅ Stock actual: 10000 unidades</span></div>
+
                 <div class="price-box">
                     <span class="price-label">Por mayor desde</span>
                     <span class="price">S/ 1.400.00</span>
